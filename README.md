@@ -73,6 +73,13 @@ player.close
   hands out three more GPU frames or closes; import them before that.
 - Failures raise `MediaUtil::Error` with FFmpeg's message.
 
+## Guides
+
+- [Probing and images](guides/images.rst): `MediaUtil.probe`, decoding
+  pictures and animations with `Image`, picking frames by time
+- [Playing video and sound](guides/playback.rst): the `Player` poll loop,
+  seeking, volume, playing without sound, GPU frames as `Dmabuf`
+
 ## License
 
 MIT

@@ -49,3 +49,6 @@ under `MediaUtil`.
 - Use a player from one thread at a time.
 - `MediaUtil::Error` for unreadable or unsupported files; `ArgumentError`
   when *pixels* is too small.
+- Guides in `guides/`: `images.rst` (probe, `Image`, `frame_at`) and
+  `playback.rst` (`Player` loop, seeking, no-sound mode, `Dmabuf` fd
+  lifetime).
