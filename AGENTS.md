@@ -34,7 +34,8 @@ under `MediaUtil`.
 
 - The C part (`ext/media.c`) compiles at link time through `ext/build.sh`
   into `ext/media.o`; set `CC` to change the compiler. A missing
-  `pkg-config` package fails the link.
+  `pkg-config` package fails the link. It compiles again when `media.c`
+  changes or the libraries' versions differ from `ext/media.o.versions`.
 - `frame` writes into *pixels* only on CPU decoding. With `hardware?` it
   returns `Dmabuf`s instead; their fds belong to the player and close
   after three more GPU frames or `close`. `hardware: false` always gives
