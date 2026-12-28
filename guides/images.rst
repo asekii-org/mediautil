@@ -1,3 +1,10 @@
+..
+   ---
+   title: Probing and images
+   description: Read what a media file holds, and decode pictures and animations into memory.
+   tags: [probe, images, animation, decoding]
+   ---
+
 Probing and images
 ==================
 
