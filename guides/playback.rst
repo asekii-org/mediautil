@@ -1,3 +1,10 @@
+..
+   ---
+   title: Playing video and sound
+   description: Play video and sound, and show each frame when it is due.
+   tags: [video, audio, playback, pipewire]
+   ---
+
 Playing video and sound
 =======================
 

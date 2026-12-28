@@ -52,4 +52,5 @@ under `MediaUtil`.
   when *pixels* is too small.
 - Guides in `guides/`: `images.rst` (probe, `Image`, `frame_at`) and
   `playback.rst` (`Player` loop, seeking, no-sound mode, `Dmabuf` fd
-  lifetime).
+  lifetime). Every guide starts with a comment
+  holding `title`, `description` and `tags` as YAML front matter.
